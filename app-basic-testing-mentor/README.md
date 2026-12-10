@@ -1,8 +1,17 @@
-# APP Basic Testing Mentor v1.0.0
-獨立的基本人工測試 Skill，無額外測試套件依賴。
-## 安裝
-解壓縮後，將整個 app-basic-testing-mentor 資料夾放入 Codex 專案的 `.agents/skills/` 或 Claude Code 專案的 `.claude/skills/`。亦可請 Agent 依其版本確認安裝目錄並協助複製；保留既有 Skills。重新開啟對話後確認可讀取 SKILL.md。若不支援 Skills，直接要求 Agent 閱讀該檔及其相對路徑資料。
+# APP Basic Testing Mentor v1.1.0
+
+適用 HTML/CSS/JavaScript + Firebase 課程，保留20項基本檢核。支援 AI 協助、人工及人機協同測試（預設）。
+
+## 安裝／更新
+解壓縮完整 app-basic-testing-mentor 資料夾。請 Codex 確認其版本支援的使用者 Skills 目錄，備份舊版至非 Skills 掃描目錄，再以新版取代同名 Skill；保留其他 Skills。若無法寫入使用者目錄，可使用專案支援的 Skills 目錄，但避免重複載入。重新開啟對話並確認 SKILL.md 顯示 v1.1.0。
+
 ## 使用
-請使用 app-basic-testing-mentor Skill，依照需求定義書、最終規格書及目前程式，引導我完成基本人工測試、修正、重測及驗收報告。不安裝額外測試套件。
-## 注意
-需要既有可執行 APP 環境及瀏覽器；Firebase 專案需有合法測試環境與權限。未驗證項目不得宣告通過。本版本為教學用，非正式資安或上線認證。
+「請使用 app-basic-testing-mentor Skill，協助我完成 APP 基本測試與驗收。」
+也可指定「只列出完整操作測試清單」或「逐項引導我操作」。
+Chrome Extension 與 Firebase Plugin 為選用，缺少時提供官方安裝引導或人工替代；不安裝額外測試套件。登入與授權由學生完成。
+
+## 輸出
+ testing/test-checklist.md、testing/acceptance-report.md（避免覆蓋既有紀錄）。
+
+## 版本說明
+v1.1.0：新增工具能力檢查、安裝引導、三種模式、完整操作清單、執行者與證據紀錄。工具支援依 Agent 版本及授權而異。
