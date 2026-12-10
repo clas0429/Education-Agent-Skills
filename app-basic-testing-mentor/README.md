@@ -1,19 +1,10 @@
-# APP Basic Testing Mentor v1.2.0
-
-適用 HTML/CSS/JavaScript + Firebase 課程，保留20項基本檢核。支援 AI 協助、人工及人機協同測試（預設）。
-
-## 安裝／更新
-解壓縮完整 app-basic-testing-mentor 資料夾。請 Codex 確認其版本支援的使用者 Skills 目錄，備份舊版至非 Skills 掃描目錄，再以新版取代同名 Skill；保留其他 Skills。若無法寫入使用者目錄，可使用專案支援的 Skills 目錄，但避免重複載入。重新開啟對話並確認 SKILL.md 顯示 v1.2.0。
-
+# APP Basic Testing Mentor v1.3.0
+學生優先、Excel 驅動的 APP 基本測試。只需系統規格書及目前程式，不要求需求定義書或額外測試套件。
+## 安裝
+將完整 app-basic-testing-mentor 資料夾安裝至 Agent 支援的 Skills 目錄。Codex 可使用專案 .agents/skills/ 或使用者層級支援目錄；請依實際版本確認。舊版備份至 Skills 掃描目錄之外，避免同名衝突。重新開啟對話確認可讀取 SKILL.md。
 ## 使用
-「請使用 app-basic-testing-mentor Skill，協助我完成 APP 基本測試與驗收。」
-也可指定「只列出完整操作測試清單」或「逐項引導我操作」。
-Chrome Extension 與 Firebase Plugin 為選用，缺少時提供官方安裝引導或人工替代；不安裝額外測試套件。登入與授權由學生完成。
-
+「請使用 app-basic-testing-mentor Skill，依照我的系統規格書及目前程式，產生完整 Excel 操作測試檢核表，讓我自行測試。」
+填寫後：「請讀取我的 Excel 檢核表，協助處理失敗及不會操作的項目，完成重測及驗收報告。」
+遇到不會操作：「請詳細說明 TC-001 要點哪裡。」仍不會再請 AI 協助操作。Chrome/Firebase 工具可選，缺少時按需引導安裝。
 ## 輸出
- testing/test-checklist.md、testing/acceptance-report.md（避免覆蓋既有紀錄）。
-
-## 版本說明
-v1.2.0：新增工具能力檢查、安裝引導、三種模式、完整操作清單、執行者與證據紀錄。工具支援依 Agent 版本及授權而異。
-
-新版可直接測試現有 APP 與 Firebase，不要求隔離環境；只操作本人虛構測試紀錄，強化具體操作提示，減少教學提問。
+ testing/APP操作測試檢核表.xlsx、testing/acceptance-report.md。若無 Excel 生成能力則提供 CSV 或 Markdown 並說明。附帶 Excel 是版型，不是實際專案測試結果。
